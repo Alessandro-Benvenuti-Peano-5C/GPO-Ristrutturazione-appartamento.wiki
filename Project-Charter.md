@@ -29,5 +29,6 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 - Un bagno con sanitari,box doccia,asciugatrice e lavatrice
 - Impianto domotico per ogni stanza
 - Armadi nuovi e spaziosi nella camera da letto
+- Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
 
 
