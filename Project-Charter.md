@@ -61,7 +61,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 
 * Piano logico temporale :
 
-![](https://github.com/Alessandro-Benvenuti-Peano-5C/GPO-Ristrutturazione-appartamento/commit/1d14a2acacd2c2f02b4e20e71df8cb4ef73a2c38)
+![](https://raw.githubusercontent.com/Alessandro-Benvenuti-Peano-5C/GPO-Ristrutturazione-appartamento/master/Cattura1.PNG)
 
 * Piano dei costi :
 
