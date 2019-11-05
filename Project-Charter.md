@@ -41,7 +41,13 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 - Comune della Città - Chivasso(Torino);
 - Permessi per la ristrutturazione - Comune di CHIVASSO(10036),To;
 - Finanziatori - Fondo risparmi,parenti,banca;
-- Persone coinvolte indirettamente - Vicini di casa(condomini);
+- Persone coinvolte indirettamente - Condomini
+
+* AMBITO DI PROGETTO :
+
+
+
+
 
 
 
