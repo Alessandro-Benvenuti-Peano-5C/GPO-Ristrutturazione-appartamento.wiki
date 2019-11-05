@@ -29,8 +29,9 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 4. Un bagno con sanitari,box doccia,asciugatrice e lavatrice
 5. Impianto domotico per ogni stanza
 6. Armadi nuovi e spaziosi nella camera da letto
-7. Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
-8. Budget di partenza : 40.000 euro (quarantamila).
+7. Controllo infissi e possibile ristrutturazione di essi 
+8.Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
+9. Budget di partenza : 40.000 euro (quarantamila).
 
 * ATTORI PRINCIPALI (Stakeholders) :
 
