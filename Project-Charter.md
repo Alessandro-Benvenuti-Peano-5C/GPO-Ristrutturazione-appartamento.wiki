@@ -58,10 +58,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 6. Possibili imprevisti sui costi del lavoro pianificati in precedenza;
 7. Possibili revoche di permessi da parte del Comune o dai condomini;
 
-
-
-
-
+* Piano logico temporale :
 
 
 
