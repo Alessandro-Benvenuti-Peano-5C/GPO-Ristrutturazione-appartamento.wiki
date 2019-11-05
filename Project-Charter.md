@@ -30,5 +30,6 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 - Impianto domotico per ogni stanza
 - Armadi nuovi e spaziosi nella camera da letto
 - Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
+- Budget di partenza : 40.000 euro (quarantamila).
 
 
