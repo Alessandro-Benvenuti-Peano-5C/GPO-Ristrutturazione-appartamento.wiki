@@ -51,3 +51,6 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 
 
 
+
+
+
