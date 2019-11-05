@@ -24,7 +24,7 @@ R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta s
 T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
 - Open-Space...fusione cucina + soggiorno(al posto di cucinino distaccato dal soggiorno)
-- Una camera da letto
+- Una camera da letto con ampi armadi
 - Un salotto spazioso ricco di ogni comfort,con possibilità di pernottamento
 - Un bagno con sanitari,box doccia,asciugatrice e lavatrice
 - Impianto domotico per ogni stanza
