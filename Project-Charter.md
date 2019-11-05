@@ -15,3 +15,23 @@ Benefici attesi dalla sua realizzazione :
 7. Avere spazio all'interno della casa per inserire in un futuro la cuccia di un cane.
 8. Massimizzazione dello spazio interno per poterlo rendere il più possibile vivibile.
 
+Obiettivi del progetto :
+
+S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
+M = Measurable (Misurabile) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
+A = Achievable (Raggiungibile) Resta coi piedi per terra, il tuo progetto deve essere realistico e commisurato alle risorse e alle capacità di cui disponi;
+R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
+T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
+
+- Open-Space...fusione cucina + soggiorno(al posto di cucinino distaccato dal soggiorno)
+- Una camera da letto
+- Un salotto spazioso ricco di ogni comfort,con possibilità di pernottamento
+2da camera che possa ospitare scrivania
+n.1 bagno che possa ospitare lavatrice e asciugatrice a gas
+n.1 armadio per camera padronale
+n.1 armadio per camera ospiti/studio
+n.1 armadio bagno/lavanderia
+n.1 armadio soggiorno/cucina
+impianto domotico
+Realizzato in 6 mesi
+
