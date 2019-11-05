@@ -37,13 +37,28 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 - Cliente - Benvenuti Alessandro (me medesimo);
 - Project Manager - Benvenuti Alessandro (me medesimo);
 - Architetto - Giovanni Fabbri;
-- Azienda Edile - G.F Edilizia Generale S.A.S;
+- Impresa Edile - G.F Edilizia Generale S.A.S;
 - Comune della Città - Chivasso(Torino);
 - Permessi per la ristrutturazione - Comune di CHIVASSO(10036),To;
 - Finanziatori - Fondo risparmi,parenti,banca;
 - Persone coinvolte indirettamente - Condomini
 
 * AMBITO DI PROGETTO :
+
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/GPO-Ristrutturazione-appartamento/blob/master/Cattura.PNG)
+
+* ANALISI DEI RISCHI :
+
+- Ritardi alla base o in fase di esecuzione dei lavori da parte dell'Impresa Edile;
+- Ritardi causati da una mal'organizzazione o imprevisti da parte dell'architetto;
+- Possibili infortuni causati sul posto di lavoro,crolli improvvisi o ritardi per messa maggiore messa in sicurezza;
+- Possibili danni agli appartamenti dei condomonini vicini o alla struttura generale;
+- Possibili danni alle apparecchiature da installare all'interno dell'appartamento o agli impianti ove 
+  collegarli(es:impianto idrico,elettrico,caldaia);
+- Possibili imprevisti sui costi del lavoro pianificati in precedenza;
+- Possibili revoche di permessi da parte del Comune o dai condomini;
+
+
 
 
 
