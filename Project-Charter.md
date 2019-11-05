@@ -23,25 +23,25 @@ A = Achievable (Raggiungibile) Resta coi piedi per terra, il tuo progetto deve e
 R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta se ne valga davvero la pena, analizzando attentamente i rapporto costi/benefici del progetto che stai per intraprendere;
 T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
--- Open-Space...fusione cucina + soggiorno(al posto di cucinino distaccato dal soggiorno)
--- Una camera da letto con ampi armadi
--- Un salotto spazioso ricco di ogni comfort,con possibilità di pernottamento
--- Un bagno con sanitari,box doccia,asciugatrice e lavatrice
--- Impianto domotico per ogni stanza
--- Armadi nuovi e spaziosi nella camera da letto
--- Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
--- Budget di partenza : 40.000 euro (quarantamila).
+1. Open-Space...fusione cucina + soggiorno(al posto di cucinino distaccato dal soggiorno)
+2. Una camera da letto con ampi armadi
+3. Un salotto spazioso ricco di ogni comfort,con possibilità di pernottamento
+4. Un bagno con sanitari,box doccia,asciugatrice e lavatrice
+5. Impianto domotico per ogni stanza
+6. Armadi nuovi e spaziosi nella camera da letto
+7. Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
+8. Budget di partenza : 40.000 euro (quarantamila).
 
 * ATTORI PRINCIPALI (Stakeholders) :
 
--- Cliente - Benvenuti Alessandro (me medesimo);
--- Project Manager - Benvenuti Alessandro (me medesimo);
--- Architetto - Giovanni Fabbri;
--- Impresa Edile - G.F Edilizia Generale S.A.S;
--- Comune della Città - Chivasso(Torino);
--- Permessi per la ristrutturazione - Comune di CHIVASSO(10036),To;
--- Finanziatori - Fondo risparmi,parenti,banca;
--- Persone coinvolte indirettamente - Condomini
+1. Cliente - Benvenuti Alessandro (me medesimo);
+2. Project Manager - Benvenuti Alessandro (me medesimo);
+3. Architetto - Giovanni Fabbri;
+4. Impresa Edile - G.F Edilizia Generale S.A.S;
+5. Comune della Città - Chivasso(Torino);
+6. Permessi per la ristrutturazione - Comune di CHIVASSO(10036),To;
+7. Finanziatori - Fondo risparmi,parenti,banca;
+8. Persone coinvolte indirettamente - Condomini
 
 * AMBITO DI PROGETTO :
 
@@ -49,14 +49,14 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 
 * ANALISI DEI RISCHI :
 
--- Ritardi alla base o in fase di esecuzione dei lavori da parte dell'Impresa Edile;
--- Ritardi causati da una mal'organizzazione o imprevisti da parte dell'architetto;
--- Possibili infortuni causati sul posto di lavoro,crolli improvvisi o ritardi per messa maggiore messa in sicurezza;
--- Possibili danni agli appartamenti dei condomonini vicini o alla struttura generale;
--- Possibili danni alle apparecchiature da installare all'interno dell'appartamento o agli impianti ove 
+1. Ritardi alla base o in fase di esecuzione dei lavori da parte dell'Impresa Edile;
+2. Ritardi causati da una mal'organizzazione o imprevisti da parte dell'architetto;
+3. Possibili infortuni causati sul posto di lavoro,crolli improvvisi o ritardi per messa maggiore messa in sicurezza;
+4. Possibili danni agli appartamenti dei condomonini vicini o alla struttura generale;
+5. Possibili danni alle apparecchiature da installare all'interno dell'appartamento o agli impianti ove 
   collegarli(es:impianto idrico,elettrico,caldaia);
--- Possibili imprevisti sui costi del lavoro pianificati in precedenza;
--- Possibili revoche di permessi da parte del Comune o dai condomini;
+6. Possibili imprevisti sui costi del lavoro pianificati in precedenza;
+7. Possibili revoche di permessi da parte del Comune o dai condomini;
 
 
 
