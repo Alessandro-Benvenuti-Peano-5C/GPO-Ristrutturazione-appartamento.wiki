@@ -26,12 +26,8 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 - Open-Space...fusione cucina + soggiorno(al posto di cucinino distaccato dal soggiorno)
 - Una camera da letto
 - Un salotto spazioso ricco di ogni comfort,con possibilità di pernottamento
-2da camera che possa ospitare scrivania
-n.1 bagno che possa ospitare lavatrice e asciugatrice a gas
-n.1 armadio per camera padronale
-n.1 armadio per camera ospiti/studio
-n.1 armadio bagno/lavanderia
-n.1 armadio soggiorno/cucina
-impianto domotico
-Realizzato in 6 mesi
+- Un bagno con sanitari,box doccia,asciugatrice e lavatrice
+- Impianto domotico per ogni stanza
+- Armadi nuovi e spaziosi nella camera da letto
+
 
