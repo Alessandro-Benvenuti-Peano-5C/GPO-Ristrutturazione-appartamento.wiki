@@ -1,11 +1,11 @@
-BREVE DESCRIZIONE DELL'IDEA :
+* BREVE DESCRIZIONE DELL'IDEA :
 
 Appena sono entrato all'interno del mio futuro appartamento,mi sono sentito come a casa,mi ha riempito la testa di ricordi,facendomi tornare al passato,a quando ero bambino e ci passavo interi pomeriggi e proprio per questo non posso che volere il meglio. Desidero un appartamento moderno,ma dallo stile caldo,accogliente e che sappia diffondere affetto,proprio com'è successo fino ad allora. Mi piacerebbe avere tutti muri intonacati di un bel colore moderno e caldo. Rendere inoltre tutto lo spazio vivibile domotizzato.
 La prima cosa che vorrò cambiare sarà il cucinino(piccolo e scomodo),modificandone l'intera struttura,rendendolo una vera e propria cucina(incorporandone il soggiorno) con al suo interno il tavolo da pranzo,un vero e proprio Open-Space.
 Successivamente passerei alla ristrutturazione del bagno,togliendo la vasca da bagno e inserendo al suo posto un box doccia.
 Rinnoverei anche l'impostazione della camera da letto,cambiando al suo interno tutti i mobili e renderei la vecchia stanza da letto di mia madre un vero e proprio salotto arredato con un divano-letto a penisola(XL) accompagnato chiaramente da un bel televisore curvo da 60 pollici.
 
-Benefici attesi dalla sua realizzazione :
+* BENEFICI ATTESI DALLA SUA REALIZZAZIONE :
 1. Un ambiente nuovo,moderno,spazioso,tecnologico ma allo stesso tempo che sappia trasmettere il calore famigliare.
 2. Avere un box doccia al posto della vasca da bagno. 
 3. Avere posto per la lavatrice e l'asciugatrice in bagno. 
@@ -15,7 +15,7 @@ Benefici attesi dalla sua realizzazione :
 7. Avere spazio all'interno della casa per inserire in un futuro la cuccia di un cane.
 8. Massimizzazione dello spazio interno per poterlo rendere il più possibile vivibile.
 
-Obiettivi del progetto :
+* OBIETTIVI DEL PROGETTO :
 
 S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
 M = Measurable (Misurabile) Deve poter essere espresso numericamente: “aumentare la produzione del 15%” o “ridurre le spese del 10%” possono rappresentare degli esempi;
@@ -31,5 +31,17 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 - Armadi nuovi e spaziosi nella camera da letto
 - Tempo di realizzazione : 8 mesi (40 settimane) - Inizio Ottobre !
 - Budget di partenza : 40.000 euro (quarantamila).
+
+* ATTORI PRINCIPALI (Stakeholders) :
+
+- Cliente - Benvenuti Alessandro (me medesimo);
+- Project Manager - Benvenuti Alessandro (me medesimo);
+- Architetto - Giovanni Fabbri;
+- Azienda Edile - G.F Edilizia Generale S.A.S;
+- Comune della Città - Chivasso(Torino);
+- Permessi per la ristrutturazione - Comune di CHIVASSO(10036),To;
+- Finanziatori - Fondo risparmi,parenti,banca;
+- Persone coinvolte indirettamente - Vicini di casa(condomini);
+
 
 
